@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Moved to `genesis-suite`.** Keep your current installation. For updates and new issues, use the maintained project. This repository preserves the previous version and its history.
+>
+> **[Open genesis-suite](../../../../genesis-suite/tree/codex/initial-release/modules/genesis-verified-reuse)** · [Download this component only](../../../../genesis-suite/releases/download/standalone-2026.12/genesis-verified-reuse.zip)
+
 ![Product flow](docs/cover.svg)
 
 # Verified Reuse
